@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login – BloodBuddy</title>
+  <link rel="stylesheet" href="css/global.css"/>
+  <link rel="stylesheet" href="css/auth.css"/>
+</head>
+<body>
+
+<!-- ══ NAVIGATION ══ -->
+<nav>
+  <a class="nav-logo" href="index.html">
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 4C20 4 7 17 7 24.5C7 31.4 13 37 20 37C27 37 33 31.4 33 24.5C33 17 20 4 20 4Z" fill="#d62828"/>
+      <line x1="20" y1="17" x2="20" y2="32" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+      <line x1="13" y1="24.5" x2="27" y2="24.5" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+    <span>Blood<em>Buddy</em></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="blogs.html">Blogs</a></li>
+  </ul>
+  <a href="register.html" class="btn-nav-login">Register</a>
+</nav>
+
+<!-- ══ AUTH LAYOUT ══ -->
+<div class="auth-page">
+
+  <!-- Left Decorative Panel -->
+  <div class="auth-panel">
+    <img src="https://images.unsplash.com/photo-1615461066841-6116e61058f4?w=1000&q=80" alt="Blood donation"/>
+    <div class="auth-panel-content">
+      <div class="auth-panel-tag">Join the Movement</div>
+      <h2>Every donation<br><em>saves a life</em></h2>
+      <p>Log in to manage your donor profile, respond to blood requests, and find donation drives near you.</p>
+      <div class="auth-panel-stats">
+        <div>
+          <div class="panel-stat-num">50K</div>
+          <div class="panel-stat-label">Donors Target</div>
+        </div>
+        <div>
+          <div class="panel-stat-num">8</div>
+          <div class="panel-stat-label">Blood Types</div>
+        </div>
+        <div>
+          <div class="panel-stat-num">Free</div>
+          <div class="panel-stat-label">Always</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Form Panel -->
+  <div class="auth-form-side">
+    <div class="auth-form-header">
+      <a href="index.html" class="logo-link">
+        <svg viewBox="0 0 40 40" fill="none">
+          <path d="M20 4C20 4 7 17 7 24.5C7 31.4 13 37 20 37C27 37 33 31.4 33 24.5C33 17 20 4 20 4Z" fill="#d62828"/>
+          <line x1="20" y1="17" x2="20" y2="32" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="13" y1="24.5" x2="27" y2="24.5" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span>Blood<em>Buddy</em></span>
+      </a>
+      <h1>Welcome Back</h1>
+      <p>Don't have an account? <a href="register.html">Create one free →</a></p>
+    </div>
+
+    <form class="auth-form" id="loginForm" novalidate>
+
+      <div class="form-group">
+        <label for="email">Email Address <span>*</span></label>
+        <input
+          class="form-input"
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          autocomplete="email"
+          required
+        />
+        <span class="form-hint" id="emailHint"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password <span>*</span></label>
+        <div class="input-wrapper">
+          <input
+            class="form-input"
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+            required
+          />
+          <button type="button" class="toggle-password" aria-label="Toggle password visibility" data-target="password">
+            <svg id="eye-login" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+        </div>
+        <span class="form-hint" id="passwordHint"></span>
+      </div>
+
+      <div class="form-extras">
+        <label class="checkbox-label">
+          <input type="checkbox" name="remember"/> Remember me
+        </label>
+        <a href="#" class="forgot-link">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="btn-submit">Log In</button>
+
+      <div class="auth-divider">or continue with</div>
+
+      <div class="social-row">
+        <button type="button" class="btn-social">
+          <svg width="18" height="18" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          Google
+        </button>
+        <button type="button" class="btn-social">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          Facebook
+        </button>
+      </div>
+
+      <p class="terms-text">
+        By logging in you agree to our <a href="privacy.html">Privacy Policy</a> and <a href="#">Terms of Use</a>.
+      </p>
+
+    </form>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h4>About BloodBuddy</h4>
+      <p>Jln Gombak, 53100 Kuala Lumpur,<br>Wilayah Persekutuan Kuala Lumpur</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Social Links</h4>
+      <ul>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Twitter</a></li>
+        <li><a href="#">Youtube</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-logo-text">Blood<em>Buddy</em></span>
+    <div class="footer-legal-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <span>·</span>
+      <a href="#">Terms of Use</a>
+    </div>
+    <span>&copy; 2024 BloodBuddy. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+  /* Toggle password visibility */
+  document.querySelectorAll('.toggle-password').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const input = document.getElementById(btn.dataset.target);
+      input.type = input.type === 'password' ? 'text' : 'password';
+    });
+  });
+
+  /* Basic client-side validation */
+  document.getElementById('loginForm').addEventListener('submit', e => {
+    e.preventDefault();
+    let valid = true;
+
+    const email    = document.getElementById('email');
+    const password = document.getElementById('password');
+    const emailHint    = document.getElementById('emailHint');
+    const passwordHint = document.getElementById('passwordHint');
+
+    /* Email */
+    if (!email.value || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)) {
+      email.classList.add('error'); email.classList.remove('success');
+      emailHint.textContent = 'Please enter a valid email address.';
+      emailHint.className = 'form-hint error';
+      valid = false;
+    } else {
+      email.classList.remove('error'); email.classList.add('success');
+      emailHint.textContent = '';
+    }
+
+    /* Password */
+    if (!password.value || password.value.length < 6) {
+      password.classList.add('error'); password.classList.remove('success');
+      passwordHint.textContent = 'Password must be at least 6 characters.';
+      passwordHint.className = 'form-hint error';
+      valid = false;
+    } else {
+      password.classList.remove('error'); password.classList.add('success');
+      passwordHint.textContent = '';
+    }
+
+    if (valid) {
+      /* Replace with real auth logic */
+      alert('Login successful! (Demo only)');
+    }
+  });
+</script>
+
+</body>
+</html>
