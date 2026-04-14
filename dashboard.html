@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Dashboard – BloodBuddy</title>
+  <link rel="stylesheet" href="css/global.css"/>
+  <link rel="stylesheet" href="css/dashboard.css"/>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">
+    <svg viewBox="0 0 40 40" fill="none"><path d="M20 4C20 4 7 17 7 24.5C7 31.4 13 37 20 37C27 37 33 31.4 33 24.5C33 17 20 4 20 4Z" fill="#d62828"/><line x1="20" y1="17" x2="20" y2="32" stroke="white" stroke-width="2.4" stroke-linecap="round"/><line x1="13" y1="24.5" x2="27" y2="24.5" stroke="white" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span>Blood<em>Buddy</em></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="events.html">Events</a></li>
+    <li><a href="about.html">About Us</a></li><li><a href="blogs.html">Blogs</a></li>
+  </ul>
+  <div class="nav-actions"></div>
+</nav>
+
+<div class="db-hero">
+  <div class="db-hero-inner">
+    <div><h1>My Dashboard</h1><p>Manage your profile, blood requests, and find compatible donors.</p></div>
+    <div><a href="index.html" class="btn-nav-ghost" style="color:rgba(255,255,255,.7);border-color:rgba(255,255,255,.3);">← Home</a></div>
+  </div>
+</div>
+
+<main>
+  <div class="db-page">
+
+    <!-- Profile -->
+    <div class="db-card">
+      <div id="profilePanel" style="display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;">Loading…</div>
+    </div>
+
+    <!-- Stats -->
+    <div id="statsRow"></div>
+
+    <!-- Tabs -->
+    <div>
+      <div class="db-tabs">
+        <button class="db-tab-btn active" data-tab="overview">📊 Overview</button>
+        <button class="db-tab-btn"        data-tab="requests">🩸 My Requests</button>
+        <button class="db-tab-btn"        data-tab="donors">🔍 Find Donors</button>
+        <button class="db-tab-btn"        data-tab="map">🗺️ Donor Map</button>
+        <button class="db-tab-btn"        data-tab="profile">👤 Edit Profile</button>
+      </div>
+
+      <!-- TAB: OVERVIEW -->
+      <div class="db-tab-pane active" id="tab-overview">
+        <div class="db-two-col">
+          <div class="db-card">
+            <div class="db-card-title">🩸 Submit Blood Request</div>
+            <div id="reqFormContainer"></div>
+          </div>
+          <div class="db-card">
+            <div class="db-card-title">📋 Recent Requests</div>
+            <div id="myReqList"><div class="db-empty">Loading…</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: MY REQUESTS -->
+      <div class="db-tab-pane" id="tab-requests">
+        <div class="db-card">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1.2rem;">
+            <div class="db-card-title" style="margin:0;border:none;padding:0;">📋 All My Requests</div>
+            <input type="search" id="reqSearch" class="db-search" placeholder="🔍 Search by blood type or location…"/>
+          </div>
+          <div id="myReqList"></div>
+        </div>
+      </div>
+
+      <!-- TAB: FIND DONORS -->
+      <div class="db-tab-pane" id="tab-donors">
+        <div class="db-card">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1.3rem;">
+            <div class="db-card-title" id="matchHeading" style="margin:0;border:none;padding:0;">🔍 Compatible Donors</div>
+            <div style="display:flex;align-items:center;gap:.6rem;">
+              <label style="font-size:.85rem;font-weight:700;">Filter Blood Type:</label>
+              <select id="donorFilter" style="padding:.45rem .8rem;border:1.5px solid var(--border);border-radius:var(--r-pill);font-family:var(--font-body);font-size:.88rem;outline:none;">
+                <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+                <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+              </select>
+            </div>
+          </div>
+          <div id="matchList"><div class="db-empty">Loading…</div></div>
+        </div>
+      </div>
+
+      <!-- TAB: MAP -->
+      <div class="db-tab-pane" id="tab-map">
+        <div class="db-card">
+          <div class="db-card-title">🗺️ Donor Locations</div>
+          <p style="font-size:.88rem;color:var(--muted);margin-bottom:1rem;">Add a Google Maps API key in <code>dashboard.html</code> to enable the interactive map. All approved donors are listed below.</p>
+          <div id="mapContainer"></div>
+          <div id="mapFallback" style="margin-top:1.2rem;"></div>
+        </div>
+      </div>
+
+      <!-- TAB: EDIT PROFILE -->
+      <div class="db-tab-pane" id="tab-profile">
+        <div id="editProfileContainer"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div><h4>About BloodBuddy</h4><p>Jln Gombak, 53100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur</p></div>
+    <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="events.html">Events</a></li></ul></div>
+    <div><h4>Social Links</h4><ul><li><a href="#">Facebook</a></li><li><a href="#">Twitter</a></li><li><a href="#">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-logo">Blood<em>Buddy</em></span>
+    <div class="footer-legal"><a href="privacy.html">Privacy Policy</a><span>·</span><a href="#">Terms</a></div>
+    <span>&copy; 2024 BloodBuddy.</span>
+  </div>
+</footer>
+<div id="bb-toasts"></div>
+<!-- Load order: app → dashboard -->
+<script src="js/app.js"></script>
+<script src="js/dashboard.js"></script>
+<!-- Google Maps (optional): replace YOUR_KEY and uncomment -->
+<!-- <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_KEY" defer></script> -->
+</body>
+</html>

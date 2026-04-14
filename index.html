@@ -1,22 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
   <title>BloodBuddy – Online Blood Donation System</title>
   <link rel="stylesheet" href="css/global.css"/>
   <link rel="stylesheet" href="css/index.css"/>
 </head>
 <body>
-
-<!-- ══ NAVIGATION ══ -->
 <nav>
   <a class="nav-logo" href="index.html">
-    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M20 4C20 4 7 17 7 24.5C7 31.4 13 37 20 37C27 37 33 31.4 33 24.5C33 17 20 4 20 4Z" fill="#d62828"/>
-      <line x1="20" y1="17" x2="20" y2="32" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
-      <line x1="13" y1="24.5" x2="27" y2="24.5" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
-    </svg>
+    <svg viewBox="0 0 40 40" fill="none"><path d="M20 4C20 4 7 17 7 24.5C7 31.4 13 37 20 37C27 37 33 31.4 33 24.5C33 17 20 4 20 4Z" fill="#d62828"/><line x1="20" y1="17" x2="20" y2="32" stroke="white" stroke-width="2.4" stroke-linecap="round"/><line x1="13" y1="24.5" x2="27" y2="24.5" stroke="white" stroke-width="2.4" stroke-linecap="round"/></svg>
     <span>Blood<em>Buddy</em></span>
   </a>
   <ul class="nav-links">
@@ -25,199 +18,119 @@
     <li><a href="about.html">About Us</a></li>
     <li><a href="blogs.html">Blogs</a></li>
   </ul>
-  <a href="login.html" class="btn-nav-login">Login</a>
+  <div class="nav-actions"></div>
 </nav>
-
 <main>
-
-  <!-- ══ HERO ══ -->
+  <!-- HERO -->
   <section class="hero">
     <div class="hero-content">
       <div class="hero-tag anim">Malaysia's Blood Network</div>
       <h1 class="anim d1">Welcome to Online<br><em>Blood Buddy System</em></h1>
-      <p class="anim d2">Blood is the most precious gift that anyone can give to another person. Donating blood not only saves the recipient's life — it also benefits the donor.</p>
-      <div class="hero-cta-group anim d3">
+      <p class="anim d2">Blood is the most precious gift anyone can give. Donating blood not only saves the recipient's life — it benefits the donor too.</p>
+      <div class="hero-btns anim d3">
         <a href="register.html" class="btn-register">Register Now</a>
-        <a href="about.html" class="btn-hero-outline">Learn More</a>
+        <a href="about.html"   class="btn-hero-ghost">Learn More</a>
       </div>
     </div>
   </section>
 
-  <!-- ══ WHY DONATE ══ -->
+  <!-- WHY DONATE -->
   <section class="why-band">
     <div class="why-inner">
       <div class="section-label"><span></span><p>Why It Matters</p></div>
       <h2 class="section-title">Every Drop Counts</h2>
       <div class="why-grid">
-        <div class="why-card anim">
-          <span class="why-icon">❤️</span>
-          <h3>Save Up to 3 Lives</h3>
-          <p>A single blood donation can be separated into components — red cells, platelets, and plasma — each saving a different patient.</p>
-        </div>
-        <div class="why-card anim d1">
-          <span class="why-icon">🩺</span>
-          <h3>Health Benefits for Donors</h3>
-          <p>Regular blood donation can reduce the risk of heart disease, lower iron levels, and stimulate the production of fresh blood cells.</p>
-        </div>
-        <div class="why-card anim d2">
-          <span class="why-icon">🌏</span>
-          <h3>Community Impact</h3>
-          <p>Blood cannot be manufactured — it can only come from generous volunteers. Your donation directly supports hospitals across Malaysia.</p>
-        </div>
+        <div class="why-card anim"><span class="why-icon">❤️</span><h3>Save Up to 3 Lives</h3><p>A single donation is split into red cells, platelets, and plasma — each helping a different patient.</p></div>
+        <div class="why-card anim d1"><span class="why-icon">🩺</span><h3>Health Benefits</h3><p>Regular donation reduces heart disease risk, lowers iron levels, and stimulates fresh blood cell production.</p></div>
+        <div class="why-card anim d2"><span class="why-icon">🌏</span><h3>Community Impact</h3><p>Blood cannot be manufactured. Your donation directly supports hospitals and patients across Malaysia.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- ══ STATS BAND ══ -->
+  <!-- STATS -->
   <section class="stats-band">
     <div class="stats-inner">
-      <div class="stat-item anim">
-        <div class="stat-num">50K</div>
-        <div class="stat-label">Donors Target by 2024</div>
-      </div>
-      <div class="stat-item anim d1">
-        <div class="stat-num">8</div>
-        <div class="stat-label">Blood Types Covered</div>
-      </div>
-      <div class="stat-item anim d2">
-        <div class="stat-num">3%+</div>
-        <div class="stat-label">Donor Growth Target</div>
-      </div>
-      <div class="stat-item anim d3">
-        <div class="stat-num">0</div>
-        <div class="stat-label">Cost to Donors or Receivers</div>
-      </div>
+      <div class="stat-item anim"><div class="stat-num">50K</div><div class="stat-lbl">Donors Target 2024</div></div>
+      <div class="stat-item anim d1"><div class="stat-num">8</div><div class="stat-lbl">Blood Types Covered</div></div>
+      <div class="stat-item anim d2"><div class="stat-num">3%+</div><div class="stat-lbl">Donor Growth Target</div></div>
+      <div class="stat-item anim d3"><div class="stat-num">Free</div><div class="stat-lbl">Always, For Everyone</div></div>
     </div>
   </section>
 
-  <!-- ══ BLOOD TYPE TABLE + REQUEST ══ -->
+  <!-- BLOOD TABLE + REQUEST -->
   <section class="table-section">
     <div class="table-layout">
-
-      <!-- Blood Type Compatibility Table -->
       <div>
         <div class="section-label"><span></span><p>Blood Info</p></div>
-        <h2 class="section-title" style="margin-bottom:1.5rem;">Compatible Blood Type Donors</h2>
+        <h2 class="section-title" style="margin-bottom:1.5rem;">Compatible Blood Types</h2>
         <div class="blood-table-wrap anim">
           <div class="table-head-bar">Compatible Blood Type Donors</div>
           <table>
-            <thead>
-              <tr>
-                <th>Blood Type</th>
-                <th>Donate Blood To</th>
-                <th>Receive Blood From</th>
-                <th>Status</th>
-              </tr>
-            </thead>
+            <thead><tr><th>Blood Type</th><th>Donate To</th><th>Receive From</th><th>Status</th></tr></thead>
             <tbody>
-              <tr><td>A+</td><td>A+ AB+</td><td>A+ A- B+ B-</td><td class="status-available">Available</td></tr>
-              <tr><td>A-</td><td>A+ A- AB+ AB-</td><td>A- O-</td><td class="status-available">Available</td></tr>
-              <tr><td>B+</td><td>B+ AB+</td><td>B+ B- O+ O-</td><td class="status-available">Available</td></tr>
-              <tr><td>B-</td><td>B+ B- AB+ AB-</td><td>O- B-</td><td class="status-available">Available</td></tr>
-              <tr><td>AB+</td><td>AB+</td><td>Everyone</td><td class="status-unavailable">Not Available</td></tr>
-              <tr><td>AB-</td><td>AB+ AB-</td><td>AB- A- B- O-</td><td class="status-available">Available</td></tr>
-              <tr><td>O+</td><td>O+ A+ B+ AB+</td><td>O+ O-</td><td class="status-unavailable">Not Available</td></tr>
-              <tr><td>O-</td><td>Everyone</td><td>O-</td><td class="status-available">Available</td></tr>
+              <tr><td>A+</td><td>A+ AB+</td><td>A+ A- B+ B-</td><td class="s-ok">Available</td></tr>
+              <tr><td>A-</td><td>A+ A- AB+ AB-</td><td>A- O-</td><td class="s-ok">Available</td></tr>
+              <tr><td>B+</td><td>B+ AB+</td><td>B+ B- O+ O-</td><td class="s-ok">Available</td></tr>
+              <tr><td>B-</td><td>B+ B- AB+ AB-</td><td>O- B-</td><td class="s-ok">Available</td></tr>
+              <tr><td>AB+</td><td>AB+</td><td>Everyone</td><td class="s-no">Not Available</td></tr>
+              <tr><td>AB-</td><td>AB+ AB-</td><td>AB- A- B- O-</td><td class="s-ok">Available</td></tr>
+              <tr><td>O+</td><td>O+ A+ B+ AB+</td><td>O+ O-</td><td class="s-no">Not Available</td></tr>
+              <tr><td>O-</td><td>Everyone</td><td>O-</td><td class="s-ok">Available</td></tr>
             </tbody>
           </table>
         </div>
       </div>
-
-      <!-- Request for Blood -->
       <div>
         <div class="section-label"><span></span><p>Need Blood?</p></div>
         <h2 class="section-title" style="margin-bottom:1.5rem;">Request for Blood</h2>
         <div class="request-box anim d1">
-          <div class="request-box-header">Request For Blood</div>
-          <div class="request-box-body">
-            <a href="login.html" class="btn-request-login">Login To Submit Request</a>
-            <div class="request-placeholder">Login required to submit a blood request</div>
+          <div class="request-box-hd">Request For Blood</div>
+          <div class="request-box-bd">
+            <a href="login.html" class="btn-req-login">Login To Submit Request</a>
+            <div class="req-placeholder">Login required to submit a blood request</div>
           </div>
         </div>
       </div>
-
     </div>
   </section>
 
-  <!-- ══ HOW IT WORKS ══ -->
+  <!-- HOW IT WORKS -->
   <section class="how-section">
     <div class="how-inner">
       <div class="section-label"><span></span><p>Process</p></div>
       <h2 class="section-title">How BloodBuddy Works</h2>
       <div class="how-steps">
-        <div class="step-card anim">
-          <div class="step-num">1</div>
-          <h3>Register</h3>
-          <p>Create your free donor profile with your blood type and location in under 2 minutes.</p>
-        </div>
-        <div class="step-card anim d1">
-          <div class="step-num">2</div>
-          <h3>Get Matched</h3>
-          <p>Our system instantly connects blood requests with compatible donors near you.</p>
-        </div>
-        <div class="step-card anim d2">
-          <div class="step-num">3</div>
-          <h3>Donate</h3>
-          <p>Visit the donation centre at the scheduled time. The whole process takes about an hour.</p>
-        </div>
-        <div class="step-card anim d3">
-          <div class="step-num">4</div>
-          <h3>Save a Life</h3>
-          <p>Your donation is processed and delivered to patients who need it most — within hours.</p>
-        </div>
+        <div class="step-card anim"><div class="step-num">1</div><h3>Register</h3><p>Create your free donor profile with blood type and location in under 2 minutes.</p></div>
+        <div class="step-card anim d1"><div class="step-num">2</div><h3>Get Matched</h3><p>Our system instantly connects blood requests with compatible donors near you.</p></div>
+        <div class="step-card anim d2"><div class="step-num">3</div><h3>Donate</h3><p>Visit the donation centre at the scheduled time. The whole process takes about an hour.</p></div>
+        <div class="step-card anim d3"><div class="step-num">4</div><h3>Save a Life</h3><p>Your donation is processed and delivered to patients who need it most — within hours.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- ══ CTA BANNER ══ -->
-  <section class="cta-banner">
+  <!-- CTA -->
+  <section class="cta-section">
     <h2>Ready to Make a Difference?</h2>
-    <p>Join thousands of Malaysians who donate blood regularly. Registration is free and takes less than 5 minutes.</p>
-    <div class="cta-group">
+    <p>Join thousands of Malaysians who donate regularly. Registration is free and takes less than 5 minutes.</p>
+    <div class="cta-btns">
       <a href="register.html" class="btn-register">Register as a Donor</a>
-      <a href="events.html" class="btn-hero-outline">Find a Donation Drive</a>
+      <a href="events.html"   class="btn-hero-ghost">Find a Drive</a>
     </div>
   </section>
-
 </main>
-
-<!-- ══ FOOTER ══ -->
 <footer>
   <div class="footer-inner">
-    <div>
-      <h4>About BloodBuddy</h4>
-      <p>Jln Gombak, 53100 Kuala Lumpur,<br>Wilayah Persekutuan Kuala Lumpur</p>
-      <p style="margin-top:.8rem;">A non-profit real-time blood request and donation network connecting donors with those in need — at no cost.</p>
-    </div>
-    <div>
-      <h4>Quick Links</h4>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="blogs.html">Blogs</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Social Links</h4>
-      <ul>
-        <li><a href="#">Facebook</a></li>
-        <li><a href="#">Twitter</a></li>
-        <li><a href="#">Youtube</a></li>
-        <li><a href="#">LinkedIn</a></li>
-      </ul>
-    </div>
+    <div><h4>About BloodBuddy</h4><p>Jln Gombak, 53100 Kuala Lumpur,<br>Wilayah Persekutuan Kuala Lumpur</p><p style="margin-top:.8rem;">A non-profit real-time blood request &amp; donation network.</p></div>
+    <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="events.html">Events</a></li><li><a href="blogs.html">Blogs</a></li></ul></div>
+    <div><h4>Social Links</h4><ul><li><a href="#">Facebook</a></li><li><a href="#">Twitter</a></li><li><a href="#">Youtube</a></li><li><a href="#">LinkedIn</a></li></ul></div>
   </div>
   <div class="footer-bottom">
-    <span class="footer-logo-text">Blood<em>Buddy</em></span>
-    <div class="footer-legal-links">
-      <a href="privacy.html">Privacy Policy</a>
-      <span>·</span>
-      <a href="#">Terms of Use</a>
-    </div>
+    <span class="footer-logo">Blood<em>Buddy</em></span>
+    <div class="footer-legal"><a href="privacy.html">Privacy Policy</a><span>·</span><a href="#">Terms of Use</a></div>
     <span>&copy; 2024 BloodBuddy. All rights reserved.</span>
   </div>
 </footer>
-
+<div id="bb-toasts"></div>
+<script src="js/app.js"></script>
 </body>
 </html>

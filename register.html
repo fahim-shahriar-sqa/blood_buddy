@@ -1,344 +1,156 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
   <title>Register – BloodBuddy</title>
   <link rel="stylesheet" href="css/global.css"/>
   <link rel="stylesheet" href="css/auth.css"/>
 </head>
 <body>
-
-<!-- ══ NAVIGATION ══ -->
 <nav>
   <a class="nav-logo" href="index.html">
-    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M20 4C20 4 7 17 7 24.5C7 31.4 13 37 20 37C27 37 33 31.4 33 24.5C33 17 20 4 20 4Z" fill="#d62828"/>
-      <line x1="20" y1="17" x2="20" y2="32" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
-      <line x1="13" y1="24.5" x2="27" y2="24.5" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
-    </svg>
+    <svg viewBox="0 0 40 40" fill="none"><path d="M20 4C20 4 7 17 7 24.5C7 31.4 13 37 20 37C27 37 33 31.4 33 24.5C33 17 20 4 20 4Z" fill="#d62828"/><line x1="20" y1="17" x2="20" y2="32" stroke="white" stroke-width="2.4" stroke-linecap="round"/><line x1="13" y1="24.5" x2="27" y2="24.5" stroke="white" stroke-width="2.4" stroke-linecap="round"/></svg>
     <span>Blood<em>Buddy</em></span>
   </a>
   <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="events.html">Events</a></li>
-    <li><a href="about.html">About Us</a></li>
-    <li><a href="blogs.html">Blogs</a></li>
+    <li><a href="index.html">Home</a></li><li><a href="events.html">Events</a></li>
+    <li><a href="about.html">About Us</a></li><li><a href="blogs.html">Blogs</a></li>
   </ul>
-  <a href="login.html" class="btn-nav-login">Login</a>
+  <div class="nav-actions"><a href="login.html" class="btn-nav-ghost">Login</a></div>
 </nav>
 
-<!-- ══ AUTH LAYOUT ══ -->
 <div class="auth-page">
-
-  <!-- Left Decorative Panel -->
   <div class="auth-panel">
     <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=1000&q=80" alt="Blood donation"/>
     <div class="auth-panel-content">
       <div class="auth-panel-tag">Be a Hero</div>
       <h2>Register &amp;<br><em>save lives today</em></h2>
-      <p>Create your free donor profile in under 3 minutes. Connect with people who need you, and find donation drives near you.</p>
+      <p>Create your free donor profile in under 3 minutes and connect with people who need you.</p>
       <div class="auth-panel-stats">
-        <div>
-          <div class="panel-stat-num">3</div>
-          <div class="panel-stat-label">Lives per donation</div>
-        </div>
-        <div>
-          <div class="panel-stat-num">Free</div>
-          <div class="panel-stat-label">Always</div>
-        </div>
-        <div>
-          <div class="panel-stat-num">MY</div>
-          <div class="panel-stat-label">Nationwide</div>
-        </div>
+        <div><div class="panel-stat-num">3</div><div class="panel-stat-lbl">Lives per Donation</div></div>
+        <div><div class="panel-stat-num">Free</div><div class="panel-stat-lbl">Always</div></div>
+        <div><div class="panel-stat-num">MY</div><div class="panel-stat-lbl">Nationwide</div></div>
       </div>
     </div>
   </div>
 
-  <!-- Right Form Panel -->
   <div class="auth-form-side">
-    <div class="auth-form-header">
-      <a href="index.html" class="logo-link">
-        <svg viewBox="0 0 40 40" fill="none">
-          <path d="M20 4C20 4 7 17 7 24.5C7 31.4 13 37 20 37C27 37 33 31.4 33 24.5C33 17 20 4 20 4Z" fill="#d62828"/>
-          <line x1="20" y1="17" x2="20" y2="32" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
-          <line x1="13" y1="24.5" x2="27" y2="24.5" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
-        </svg>
-        <span>Blood<em>Buddy</em></span>
-      </a>
-      <h1>Create Account</h1>
-      <p>Already registered? <a href="login.html">Log in here →</a></p>
-    </div>
+    <a href="index.html" class="auth-logo">
+      <svg viewBox="0 0 40 40" fill="none"><path d="M20 4C20 4 7 17 7 24.5C7 31.4 13 37 20 37C27 37 33 31.4 33 24.5C33 17 20 4 20 4Z" fill="#d62828"/><line x1="20" y1="17" x2="20" y2="32" stroke="white" stroke-width="2.4" stroke-linecap="round"/><line x1="13" y1="24.5" x2="27" y2="24.5" stroke="white" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>Blood<em>Buddy</em></span>
+    </a>
+    <h1>Create Account</h1>
+    <p>Already registered? <a href="login.html">Log in here →</a></p>
 
     <form class="auth-form" id="registerForm" novalidate>
 
-      <!-- Personal Info -->
-      <div class="form-section-title">Personal Information</div>
-
+      <div class="form-sec-title">Personal Information</div>
       <div class="form-row">
         <div class="form-group">
-          <label for="firstName">First Name <span>*</span></label>
-          <input class="form-input" type="text" id="firstName" name="firstName" placeholder="Ahmad" autocomplete="given-name" required/>
-          <span class="form-hint" id="firstNameHint"></span>
+          <label for="regFirst">First Name <span>*</span></label>
+          <input class="form-input" type="text" id="regFirst" placeholder="Ahmad" autocomplete="given-name" required/>
+          <span class="form-hint" id="h_first"></span>
         </div>
         <div class="form-group">
-          <label for="lastName">Last Name <span>*</span></label>
-          <input class="form-input" type="text" id="lastName" name="lastName" placeholder="Abdullah" autocomplete="family-name" required/>
-          <span class="form-hint" id="lastNameHint"></span>
+          <label for="regLast">Last Name <span>*</span></label>
+          <input class="form-input" type="text" id="regLast" placeholder="Abdullah" autocomplete="family-name" required/>
+          <span class="form-hint" id="h_last"></span>
         </div>
       </div>
-
       <div class="form-group">
         <label for="regEmail">Email Address <span>*</span></label>
-        <input class="form-input" type="email" id="regEmail" name="email" placeholder="you@example.com" autocomplete="email" required/>
-        <span class="form-hint" id="regEmailHint"></span>
+        <input class="form-input" type="email" id="regEmail" placeholder="you@example.com" autocomplete="email" required/>
+        <span class="form-hint" id="h_email"></span>
       </div>
-
       <div class="form-group">
-        <label for="phone">Phone Number <span>*</span></label>
-        <input class="form-input" type="tel" id="phone" name="phone" placeholder="+60 12-345 6789" autocomplete="tel" required/>
-        <span class="form-hint" id="phoneHint"></span>
+        <label for="regPhone">Phone Number <span>*</span></label>
+        <input class="form-input" type="tel" id="regPhone" placeholder="+60 12-345 6789" autocomplete="tel" required/>
+        <span class="form-hint" id="h_phone"></span>
       </div>
 
-      <!-- Donor Info -->
-      <div class="form-section-title">Donor Profile</div>
-
+      <div class="form-sec-title">Donor Profile</div>
       <div class="form-row">
         <div class="form-group">
-          <label for="bloodType">Blood Type <span>*</span></label>
-          <select class="form-input form-select" id="bloodType" name="bloodType" required>
+          <label for="regBlood">Blood Type <span>*</span></label>
+          <select class="form-input form-select" id="regBlood" required>
             <option value="" disabled selected>Select type</option>
-            <option value="A+">A+</option>
-            <option value="A-">A-</option>
-            <option value="B+">B+</option>
-            <option value="B-">B-</option>
-            <option value="AB+">AB+</option>
-            <option value="AB-">AB-</option>
-            <option value="O+">O+</option>
-            <option value="O-">O-</option>
+            <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+            <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
           </select>
-          <span class="form-hint" id="bloodTypeHint"></span>
+          <span class="form-hint" id="h_blood"></span>
         </div>
         <div class="form-group">
-          <label for="state">State <span>*</span></label>
-          <select class="form-input form-select" id="state" name="state" required>
+          <label for="regState">State <span>*</span></label>
+          <select class="form-input form-select" id="regState" required>
             <option value="" disabled selected>Select state</option>
-            <option>Kuala Lumpur</option>
-            <option>Selangor</option>
-            <option>Penang</option>
-            <option>Johor</option>
-            <option>Perak</option>
-            <option>Sabah</option>
-            <option>Sarawak</option>
-            <option>Kedah</option>
-            <option>Kelantan</option>
-            <option>Melaka</option>
-            <option>Negeri Sembilan</option>
-            <option>Pahang</option>
-            <option>Perlis</option>
-            <option>Putrajaya</option>
-            <option>Terengganu</option>
+            <option>Kuala Lumpur</option><option>Selangor</option><option>Penang</option>
+            <option>Johor</option><option>Perak</option><option>Sabah</option><option>Sarawak</option>
+            <option>Kedah</option><option>Kelantan</option><option>Melaka</option>
+            <option>Negeri Sembilan</option><option>Pahang</option><option>Perlis</option>
+            <option>Putrajaya</option><option>Terengganu</option>
           </select>
-          <span class="form-hint" id="stateHint"></span>
+          <span class="form-hint" id="h_state"></span>
         </div>
       </div>
-
       <div class="form-group">
-        <label for="role">I want to register as <span>*</span></label>
-        <select class="form-input form-select" id="role" name="role" required>
+        <label for="regRole">Register As <span>*</span></label>
+        <select class="form-input form-select" id="regRole" required>
           <option value="" disabled selected>Select role</option>
           <option value="donor">Blood Donor</option>
           <option value="recipient">Blood Recipient / Requester</option>
           <option value="organiser">Donation Event Organiser</option>
         </select>
-        <span class="form-hint" id="roleHint"></span>
+        <span class="form-hint" id="h_role"></span>
       </div>
 
-      <!-- Security -->
-      <div class="form-section-title">Security</div>
-
+      <div class="form-sec-title">Security</div>
       <div class="form-group">
-        <label for="regPassword">Password <span>*</span></label>
-        <div class="input-wrapper">
-          <input class="form-input" type="password" id="regPassword" name="password" placeholder="Minimum 8 characters" autocomplete="new-password" required/>
-          <button type="button" class="toggle-password" aria-label="Toggle password" data-target="regPassword">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
-              <circle cx="12" cy="12" r="3"/>
-            </svg>
+        <label for="regPw">Password <span>*</span></label>
+        <div class="input-wrap">
+          <input class="form-input" type="password" id="regPw" placeholder="Minimum 8 characters" autocomplete="new-password" required/>
+          <button type="button" class="toggle-pw" data-target="regPw">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
           </button>
         </div>
-        <span class="form-hint" id="regPasswordHint"></span>
+        <span class="form-hint" id="h_pw"></span>
       </div>
-
       <div class="form-group">
-        <label for="confirmPassword">Confirm Password <span>*</span></label>
-        <div class="input-wrapper">
-          <input class="form-input" type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter your password" autocomplete="new-password" required/>
-          <button type="button" class="toggle-password" aria-label="Toggle password" data-target="confirmPassword">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
-              <circle cx="12" cy="12" r="3"/>
-            </svg>
+        <label for="regPwConfirm">Confirm Password <span>*</span></label>
+        <div class="input-wrap">
+          <input class="form-input" type="password" id="regPwConfirm" placeholder="Re-enter password" autocomplete="new-password" required/>
+          <button type="button" class="toggle-pw" data-target="regPwConfirm">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
           </button>
         </div>
-        <span class="form-hint" id="confirmPasswordHint"></span>
+        <span class="form-hint" id="h_cpw"></span>
       </div>
-
-      <!-- Terms -->
       <div class="form-group">
         <label class="checkbox-label">
-          <input type="checkbox" id="terms" name="terms" required/>
-          I agree to the <a href="privacy.html" style="color:var(--red); font-weight:700;">Privacy Policy</a> and <a href="#" style="color:var(--red); font-weight:700;">Terms of Use</a>
+          <input type="checkbox" id="regTerms"/> I agree to the <a href="privacy.html" style="color:var(--red);font-weight:700;">Privacy Policy</a> and <a href="#" style="color:var(--red);font-weight:700;">Terms of Use</a>
         </label>
-        <span class="form-hint" id="termsHint"></span>
+        <span class="form-hint" id="h_terms"></span>
       </div>
 
       <button type="submit" class="btn-submit">Create Account</button>
-
-      <p class="terms-text">
-        Already have an account? <a href="login.html">Log in here</a>
-      </p>
-
+      <p class="terms-text">Already have an account? <a href="login.html">Log in here</a></p>
     </form>
   </div>
 </div>
 
-<!-- ══ FOOTER ══ -->
 <footer>
   <div class="footer-inner">
-    <div>
-      <h4>About BloodBuddy</h4>
-      <p>Jln Gombak, 53100 Kuala Lumpur,<br>Wilayah Persekutuan Kuala Lumpur</p>
-    </div>
-    <div>
-      <h4>Quick Links</h4>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="blogs.html">Blogs</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Social Links</h4>
-      <ul>
-        <li><a href="#">Facebook</a></li>
-        <li><a href="#">Twitter</a></li>
-        <li><a href="#">Youtube</a></li>
-        <li><a href="#">LinkedIn</a></li>
-      </ul>
-    </div>
+    <div><h4>About BloodBuddy</h4><p>Jln Gombak, 53100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur</p></div>
+    <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="events.html">Events</a></li></ul></div>
+    <div><h4>Social Links</h4><ul><li><a href="#">Facebook</a></li><li><a href="#">Twitter</a></li><li><a href="#">LinkedIn</a></li></ul></div>
   </div>
   <div class="footer-bottom">
-    <span class="footer-logo-text">Blood<em>Buddy</em></span>
-    <div class="footer-legal-links">
-      <a href="privacy.html">Privacy Policy</a>
-      <span>·</span>
-      <a href="#">Terms of Use</a>
-    </div>
-    <span>&copy; 2024 BloodBuddy. All rights reserved.</span>
+    <span class="footer-logo">Blood<em>Buddy</em></span>
+    <div class="footer-legal"><a href="privacy.html">Privacy Policy</a><span>·</span><a href="#">Terms</a></div>
+    <span>&copy; 2024 BloodBuddy.</span>
   </div>
 </footer>
-
-<script>
-  /* Toggle password visibility */
-  document.querySelectorAll('.toggle-password').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const input = document.getElementById(btn.dataset.target);
-      input.type = input.type === 'password' ? 'text' : 'password';
-    });
-  });
-
-  /* Helper: mark field error/success */
-  function setField(inputEl, hintEl, msg, isError) {
-    inputEl.classList.toggle('error',   isError);
-    inputEl.classList.toggle('success', !isError);
-    hintEl.textContent  = msg;
-    hintEl.className = 'form-hint ' + (isError ? 'error' : 'success');
-  }
-
-  /* Form validation */
-  document.getElementById('registerForm').addEventListener('submit', e => {
-    e.preventDefault();
-    let valid = true;
-
-    const fields = {
-      firstName:       { el: document.getElementById('firstName'),       hint: document.getElementById('firstNameHint') },
-      lastName:        { el: document.getElementById('lastName'),        hint: document.getElementById('lastNameHint') },
-      regEmail:        { el: document.getElementById('regEmail'),        hint: document.getElementById('regEmailHint') },
-      phone:           { el: document.getElementById('phone'),           hint: document.getElementById('phoneHint') },
-      bloodType:       { el: document.getElementById('bloodType'),       hint: document.getElementById('bloodTypeHint') },
-      state:           { el: document.getElementById('state'),           hint: document.getElementById('stateHint') },
-      role:            { el: document.getElementById('role'),            hint: document.getElementById('roleHint') },
-      regPassword:     { el: document.getElementById('regPassword'),     hint: document.getElementById('regPasswordHint') },
-      confirmPassword: { el: document.getElementById('confirmPassword'), hint: document.getElementById('confirmPasswordHint') },
-    };
-
-    /* First name */
-    if (!fields.firstName.el.value.trim()) {
-      setField(fields.firstName.el, fields.firstName.hint, 'First name is required.', true); valid = false;
-    } else { setField(fields.firstName.el, fields.firstName.hint, '', false); }
-
-    /* Last name */
-    if (!fields.lastName.el.value.trim()) {
-      setField(fields.lastName.el, fields.lastName.hint, 'Last name is required.', true); valid = false;
-    } else { setField(fields.lastName.el, fields.lastName.hint, '', false); }
-
-    /* Email */
-    if (!fields.regEmail.el.value || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.regEmail.el.value)) {
-      setField(fields.regEmail.el, fields.regEmail.hint, 'Please enter a valid email address.', true); valid = false;
-    } else { setField(fields.regEmail.el, fields.regEmail.hint, '', false); }
-
-    /* Phone */
-    if (!fields.phone.el.value.trim()) {
-      setField(fields.phone.el, fields.phone.hint, 'Phone number is required.', true); valid = false;
-    } else { setField(fields.phone.el, fields.phone.hint, '', false); }
-
-    /* Blood type */
-    if (!fields.bloodType.el.value) {
-      setField(fields.bloodType.el, fields.bloodType.hint, 'Please select your blood type.', true); valid = false;
-    } else { setField(fields.bloodType.el, fields.bloodType.hint, '', false); }
-
-    /* State */
-    if (!fields.state.el.value) {
-      setField(fields.state.el, fields.state.hint, 'Please select your state.', true); valid = false;
-    } else { setField(fields.state.el, fields.state.hint, '', false); }
-
-    /* Role */
-    if (!fields.role.el.value) {
-      setField(fields.role.el, fields.role.hint, 'Please select a role.', true); valid = false;
-    } else { setField(fields.role.el, fields.role.hint, '', false); }
-
-    /* Password */
-    if (!fields.regPassword.el.value || fields.regPassword.el.value.length < 8) {
-      setField(fields.regPassword.el, fields.regPassword.hint, 'Password must be at least 8 characters.', true); valid = false;
-    } else { setField(fields.regPassword.el, fields.regPassword.hint, '✓ Looks good', false); }
-
-    /* Confirm password */
-    if (fields.confirmPassword.el.value !== fields.regPassword.el.value) {
-      setField(fields.confirmPassword.el, fields.confirmPassword.hint, 'Passwords do not match.', true); valid = false;
-    } else if (fields.confirmPassword.el.value) {
-      setField(fields.confirmPassword.el, fields.confirmPassword.hint, '✓ Passwords match', false);
-    }
-
-    /* Terms */
-    const termsEl   = document.getElementById('terms');
-    const termsHint = document.getElementById('termsHint');
-    if (!termsEl.checked) {
-      termsHint.textContent = 'You must agree to the terms to register.';
-      termsHint.className   = 'form-hint error';
-      valid = false;
-    } else {
-      termsHint.textContent = '';
-    }
-
-    if (valid) {
-      /* Replace with real registration logic */
-      alert('Registration successful! (Demo only)');
-    }
-  });
-</script>
-
+<div id="bb-toasts"></div>
+<script src="js/app.js"></script>
+<script src="js/auth.js"></script>
 </body>
 </html>

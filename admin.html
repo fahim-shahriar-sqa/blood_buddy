@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Admin Panel – BloodBuddy</title>
+  <link rel="stylesheet" href="css/global.css"/>
+  <link rel="stylesheet" href="css/admin.css"/>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">
+    <svg viewBox="0 0 40 40" fill="none"><path d="M20 4C20 4 7 17 7 24.5C7 31.4 13 37 20 37C27 37 33 31.4 33 24.5C33 17 20 4 20 4Z" fill="#d62828"/><line x1="20" y1="17" x2="20" y2="32" stroke="white" stroke-width="2.4" stroke-linecap="round"/><line x1="13" y1="24.5" x2="27" y2="24.5" stroke="white" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span>Blood<em>Buddy</em></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="events.html">Events</a></li>
+    <li><a href="about.html">About Us</a></li><li><a href="blogs.html">Blogs</a></li>
+  </ul>
+  <div class="nav-actions"></div>
+</nav>
+
+<div class="admin-hero">
+  <div class="admin-hero-inner">
+    <div><h1>Admin Panel</h1><p>Manage users, approve donor accounts, and oversee all blood requests.</p></div>
+    <div class="admin-badge">🔐 Admin Access</div>
+  </div>
+</div>
+
+<main>
+  <div class="admin-page">
+
+    <!-- Stats -->
+    <div id="adminStats"></div>
+
+    <!-- Tabs -->
+    <div>
+      <div class="admin-tabs">
+        <button class="admin-tab-btn active" data-tab="users">👥 Manage Users</button>
+        <button class="admin-tab-btn"        data-tab="requests">🩸 Manage Requests</button>
+      </div>
+
+      <!-- USERS TAB -->
+      <div class="admin-tab-pane active" id="atab-users">
+        <div class="admin-table-wrap">
+          <div class="admin-table-hd">
+            <h3>All Registered Users</h3>
+            <input type="search" id="userSearch" class="admin-search" placeholder="🔍 Search name, email, blood type…"/>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="admin-table">
+              <thead><tr><th>Full Name</th><th>Email</th><th>Blood Type</th><th>State</th><th>Role</th><th>Status</th><th>Actions</th></tr></thead>
+              <tbody id="usersTbody"><tr><td colspan="7" style="text-align:center;padding:2rem;color:var(--muted);">Loading…</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- REQUESTS TAB -->
+      <div class="admin-tab-pane" id="atab-requests">
+        <div class="admin-table-wrap">
+          <div class="admin-table-hd">
+            <h3>All Blood Requests</h3>
+            <input type="search" id="reqSearch" class="admin-search" placeholder="🔍 Search name, blood type, location…"/>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="admin-table">
+              <thead><tr><th>Requested By</th><th>Blood Type</th><th>Location</th><th>Contact</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead>
+              <tbody id="reqsTbody"><tr><td colspan="7" style="text-align:center;padding:2rem;color:var(--muted);">Loading…</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Danger zone -->
+    <div class="danger-card">
+      <div><h4>⚠️ Danger Zone</h4><p>Clear all users, requests, and session data from localStorage. Use for testing only.</p></div>
+      <button id="clearBtn" class="btn-danger-full">Clear All Data</button>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div><h4>About BloodBuddy</h4><p>Jln Gombak, 53100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur</p></div>
+    <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="events.html">Events</a></li></ul></div>
+    <div><h4>Social Links</h4><ul><li><a href="#">Facebook</a></li><li><a href="#">Twitter</a></li><li><a href="#">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-logo">Blood<em>Buddy</em></span>
+    <div class="footer-legal"><a href="privacy.html">Privacy Policy</a><span>·</span><a href="#">Terms</a></div>
+    <span>&copy; 2024 BloodBuddy.</span>
+  </div>
+</footer>
+<div id="bb-toasts"></div>
+<script src="js/app.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
